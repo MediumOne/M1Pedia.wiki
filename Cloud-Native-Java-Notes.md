@@ -14,3 +14,4 @@
 ### Ch 1 - The Cloud Native Application
 * "You build it, you run it." - Werner Vogels, Amazon CTO.
 * Page 11 - Microservices. Three paragraphs on "why microservices"
+* [The Twelve Factors](https://github.com/MediumOne/M1Pedia/wiki/The-Twelve-Factors)
