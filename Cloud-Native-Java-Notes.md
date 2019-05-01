@@ -1,0 +1,16 @@
+### Foreword
+* Pivotal Cloud Foundry - Cloud Native Platform
+* Spring Boot - a microservice and DevOps friendly approach to enterprise development.
+* Spring Cloud - world's first microservice mesh
+### Foreword 2
+* Spring Triangle - dependency injection, Portable Service Abstractions, AOP.
+* Atomist - simple, productive structure and abstraction for project source code, issue tracker, deployed environment, etc., enabling powerful deployment automation.
+### Preface
+* Weaponized Empathy
+* What is middleware?
+* What is domain-driven thinking?
+* What is a service broker?
+* What is an observable?
+### Ch 1 - The Cloud Native Application
+* "You build it, you run it." - Werner Vogels, Amazon CTO.
+* Page 11 - Microservices. Three paragraphs on "why microservices"
