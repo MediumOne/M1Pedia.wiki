@@ -11,3 +11,7 @@ Example: Cloud Foundry
 
 ### Infrastructure as a Service (IaaS)
 "Providing management services to control virtualized computing infrastructure is one of the primary concepts of cloud computing, called Infrastructure as a Service, commonly referred to as IaaS."
+
+### References
+
+https://blog.neap.co/the-serverless-series-what-is-serverless-d651fbacf3f4
