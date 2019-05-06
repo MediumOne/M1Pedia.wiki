@@ -15,3 +15,8 @@
 * "You build it, you run it." - Werner Vogels, Amazon CTO.
 * Page 11 - Microservices. Three paragraphs on "why microservices"
 * [The Twelve Factors](https://github.com/MediumOne/M1Pedia/wiki/The-Twelve-Factors)
+### Related Links
+* https://github.com/nsega/cloud-native-java
+* https://github.com/saturnism/awesome-cloud-native-java
+* https://github.com/dhaval201279/cloud-native-java-demo
+* https://blogs.vmware.com/cloudnative/2019/04/12/blue-green-deployments-contours-ingressroute/
