@@ -1,0 +1,1 @@
+1. Check if a firewall is blocking outbound ports: http://portquiz.net/
